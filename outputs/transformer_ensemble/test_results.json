@@ -1,0 +1,28 @@
+{
+  "model": "transformer_ensemble",
+  "method": "Soft voting from phobert_base_v2, xlm_roberta_base",
+  "members": [
+    "phobert_base_v2",
+    "xlm_roberta_base"
+  ],
+  "metrics": {
+    "accuracy": 0.8304093567251462,
+    "precision_macro": 0.8045088566827697,
+    "recall_macro": 0.8384171803539471,
+    "f1_macro": 0.8145544295276916,
+    "precision_clickbait": 0.6814814814814815,
+    "recall_clickbait": 0.8598130841121495,
+    "f1_clickbait": 0.7603305785123967,
+    "classification_report": "                 precision    recall  f1-score   support\n\nKhông clickbait     0.9275    0.8170    0.8688       235\n      Clickbait     0.6815    0.8598    0.7603       107\n\n       accuracy                         0.8304       342\n      macro avg     0.8045    0.8384    0.8146       342\n   weighted avg     0.8506    0.8304    0.8348       342\n",
+    "confusion_matrix": [
+      [
+        192,
+        43
+      ],
+      [
+        15,
+        92
+      ]
+    ]
+  }
+}

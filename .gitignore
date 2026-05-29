@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Backup files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Cache
+.cache/
+hf_cache/
+huggingface/
+
+# Large model files
+outputs/*/checkpoint*/
+outputs/*/checkpoints/
+outputs/*/final_model/
+outputs/*/model.safetensors
+outputs/*/*.bin
+outputs/*/*.pt
+outputs/*/*.pth
+outputs/*/*.ckpt
+
+# Không đẩy adapter/model nặng nếu quá 100MB
+outputs/gptoss_qlora/final_adapter/
+
+# Giữ kết quả nhỏ
+!outputs/
+!outputs/comparison/
+!outputs/comparison/**
+!outputs/*/test_results.json
+!outputs/*/test_predictions.csv
+!outputs/*/confusion_matrix.png
+!outputs/*/training_curve.png
+!outputs/*/training_curves.png
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+{
+  "model": "gptoss_zeroshot",
+  "model_name": "openai/gpt-oss-20b",
+  "method": "GPT-OSS log-probability scoring without fine-tuning",
+  "inference_seconds": 62.454410791397095,
+  "config": {
+    "data_dir": "data/splits",
+    "output_dir": "outputs/gptoss_zeroshot",
+    "model_name": "openai/gpt-oss-20b",
+    "max_length": 384,
+    "fewshot": false,
+    "load_in_4bit": true,
+    "limit": 0
+  },
+  "metrics": {
+    "accuracy": 0.6900584795321637,
+    "precision_macro": 0.6169147925245486,
+    "recall_macro": 0.5733943129846888,
+    "f1_macro": 0.571306939123031,
+    "precision_clickbait": 0.509090909090909,
+    "recall_clickbait": 0.2616822429906542,
+    "f1_clickbait": 0.345679012345679,
+    "classification_report": "                 precision    recall  f1-score   support\n\nKhông clickbait     0.7247    0.8851    0.7969       235\n      Clickbait     0.5091    0.2617    0.3457       107\n\n       accuracy                         0.6901       342\n      macro avg     0.6169    0.5734    0.5713       342\n   weighted avg     0.6573    0.6901    0.6558       342\n",
+    "confusion_matrix": [
+      [
+        208,
+        27
+      ],
+      [
+        79,
+        28
+      ]
+    ]
+  }
+}

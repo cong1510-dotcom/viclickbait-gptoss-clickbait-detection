@@ -1,0 +1,50 @@
+{
+  "model": "phobert_base_v2",
+  "model_name": "vinai/phobert-base-v2",
+  "method": "Transformer sequence classification fine-tuning",
+  "train_seconds": 78.4252417087555,
+  "train_minutes": 1.3070873618125916,
+  "split_sizes": {
+    "train_original": 2731,
+    "train_used": 2731,
+    "val": 341,
+    "test": 342
+  },
+  "config": {
+    "data_dir": "data/splits",
+    "output_dir": "outputs/phobert_base_v2",
+    "model_name": "vinai/phobert-base-v2",
+    "tag": "phobert_base_v2",
+    "max_length": 256,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "epochs": 8,
+    "lr": 3e-05,
+    "weight_decay": 0.02,
+    "warmup_ratio": 0.06,
+    "label_smoothing": 0.1,
+    "patience": 3,
+    "seed": 42,
+    "balance_train": false
+  },
+  "metrics": {
+    "accuracy": 0.8362573099415205,
+    "precision_macro": 0.8079964361287448,
+    "recall_macro": 0.8299463113939153,
+    "f1_macro": 0.8165868607546447,
+    "precision_clickbait": 0.7073170731707317,
+    "recall_clickbait": 0.8130841121495327,
+    "f1_clickbait": 0.7565217391304347,
+    "classification_report": "                 precision    recall  f1-score   support\n\nKhông clickbait     0.9087    0.8468    0.8767       235\n      Clickbait     0.7073    0.8131    0.7565       107\n\n       accuracy                         0.8363       342\n      macro avg     0.8080    0.8299    0.8166       342\n   weighted avg     0.8457    0.8363    0.8391       342\n",
+    "confusion_matrix": [
+      [
+        199,
+        36
+      ],
+      [
+        20,
+        87
+      ]
+    ]
+  }
+}

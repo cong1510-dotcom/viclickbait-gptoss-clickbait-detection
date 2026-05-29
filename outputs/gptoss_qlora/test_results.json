@@ -1,0 +1,52 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "method": "GPT-OSS QLoRA Generative SFT + log-probability scoring",
+  "train_seconds": 4518.359021186829,
+  "train_minutes": 75.30598368644715,
+  "split_sizes": {
+    "train_original": 2731,
+    "train_used": 3758,
+    "val": 341,
+    "test": 342
+  },
+  "config": {
+    "data_dir": "data/splits",
+    "output_dir": "outputs/gptoss_qlora",
+    "model_name": "openai/gpt-oss-20b",
+    "max_length": 256,
+    "balance_train": true,
+    "batch_size": 1,
+    "grad_accum": 16,
+    "epochs": 5,
+    "lr": 0.0001,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "patience": 2,
+    "seed": 42,
+    "load_in_4bit": true,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": "all-linear",
+    "attn_implementation": "auto",
+    "logging_steps": 10
+  },
+  "metrics": {
+    "accuracy": 0.8538011695906432,
+    "f1_binary": 0.7619047619047619,
+    "f1_macro": 0.8282097649186256,
+    "precision": 0.7766990291262136,
+    "recall": 0.7476635514018691,
+    "classification_report": "               precision    recall  f1-score   support\n\nnon-clickbait     0.8870    0.9021    0.8945       235\n    clickbait     0.7767    0.7477    0.7619       107\n\n     accuracy                         0.8538       342\n    macro avg     0.8319    0.8249    0.8282       342\n weighted avg     0.8525    0.8538    0.8530       342\n",
+    "confusion_matrix": [
+      [
+        212,
+        23
+      ],
+      [
+        27,
+        80
+      ]
+    ]
+  }
+}

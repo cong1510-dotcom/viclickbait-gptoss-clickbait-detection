@@ -1,0 +1,50 @@
+{
+  "model": "xlm_roberta_base",
+  "model_name": "xlm-roberta-base",
+  "method": "Transformer sequence classification fine-tuning",
+  "train_seconds": 105.6656882762909,
+  "train_minutes": 1.7610948046048482,
+  "split_sizes": {
+    "train_original": 2731,
+    "train_used": 2731,
+    "val": 341,
+    "test": 342
+  },
+  "config": {
+    "data_dir": "data/splits",
+    "output_dir": "outputs/xlm_roberta_base",
+    "model_name": "xlm-roberta-base",
+    "tag": "xlm_roberta_base",
+    "max_length": 256,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "epochs": 8,
+    "lr": 2e-05,
+    "weight_decay": 0.02,
+    "warmup_ratio": 0.06,
+    "label_smoothing": 0.1,
+    "patience": 3,
+    "seed": 42,
+    "balance_train": false
+  },
+  "metrics": {
+    "accuracy": 0.8245614035087719,
+    "precision_macro": 0.7950712389215063,
+    "recall_macro": 0.8137999602306621,
+    "f1_macro": 0.8026315789473684,
+    "precision_clickbait": 0.6942148760330579,
+    "recall_clickbait": 0.7850467289719626,
+    "f1_clickbait": 0.7368421052631579,
+    "classification_report": "                 precision    recall  f1-score   support\n\nKhông clickbait     0.8959    0.8426    0.8684       235\n      Clickbait     0.6942    0.7850    0.7368       107\n\n       accuracy                         0.8246       342\n      macro avg     0.7951    0.8138    0.8026       342\n   weighted avg     0.8328    0.8246    0.8273       342\n",
+    "confusion_matrix": [
+      [
+        198,
+        37
+      ],
+      [
+        23,
+        84
+      ]
+    ]
+  }
+}

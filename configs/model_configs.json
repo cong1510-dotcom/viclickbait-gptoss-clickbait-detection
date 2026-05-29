@@ -1,0 +1,70 @@
+{
+  "task": "ViClickbait2025 binary classification",
+  "labels": {
+    "0": "Không clickbait",
+    "1": "Clickbait"
+  },
+  "recommended_order": [
+    "phobert_base_v2",
+    "xlm_roberta_base",
+    "transformer_ensemble",
+    "gptoss_zeroshot",
+    "gptoss_fewshot",
+    "gptoss_qlora"
+  ],
+  "transformer_baselines": {
+    "phobert_base_v2": {
+      "model_name": "vinai/phobert-base-v2",
+      "max_length": 256,
+      "batch_size": 16,
+      "grad_accum": 1,
+      "epochs": 8,
+      "lr": 3e-05,
+      "weight_decay": 0.02,
+      "warmup_ratio": 0.06,
+      "label_smoothing": 0.1,
+      "patience": 3
+    },
+    "phobert_base_original_optional": {
+      "model_name": "vinai/phobert-base",
+      "max_length": 256,
+      "batch_size": 8,
+      "grad_accum": 2,
+      "epochs": 5,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "label_smoothing": 0.05,
+      "patience": 2
+    },
+    "xlm_roberta_base": {
+      "model_name": "xlm-roberta-base",
+      "max_length": 256,
+      "batch_size": 16,
+      "grad_accum": 1,
+      "epochs": 8,
+      "lr": 2e-05,
+      "weight_decay": 0.02,
+      "warmup_ratio": 0.06,
+      "label_smoothing": 0.1,
+      "patience": 3
+    }
+  },
+  "gptoss": {
+    "model_name": "openai/gpt-oss-20b",
+    "max_length": 384,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "epochs": 8,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "patience": 2,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.05,
+    "target_modules": "all-linear",
+    "load_in_4bit": true,
+    "balance_train": true
+  }
+}
